@@ -1,0 +1,15 @@
+# Ignore virtual environment
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# FAISS / vector DB (optional, usually ignore)
+vectorstore/
+
+# OS / misc
+.DS_Store
+.env
