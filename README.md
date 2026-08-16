@@ -98,10 +98,6 @@ git push origin main
         <li><strong>Report Generation:</strong> AI generates a downloadable PDF report.</li>
     </ol>
 
-## 🌐 Deployed Version
-
-The app is deployed on **Streamlit**! You can check out the live version and explore the analysis on your own:[Streamlit App](https://ai-lawyer-rag-with-deepseek.streamlit.app/).
-
     
   <h2>🎯 Future Improvements</h2>
     <ul>
